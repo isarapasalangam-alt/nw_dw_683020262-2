@@ -51,7 +51,8 @@ def main() -> None:
                     FROM read_csv(
                         '{csv_path_sql}',
                         header = true,
-                        types = {types_sql}
+                        types = {types_sql},
+                        dateformat = '%m/%d/%Y %H:%M:%S'
                     )
                 """
             else:

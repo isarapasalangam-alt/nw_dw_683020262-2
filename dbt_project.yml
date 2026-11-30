@@ -1,5 +1,6 @@
 name: northwind_dw
 version: "1.0.0"
+# ชื่อ profile ที่ใช้เชื่อมต่อฐานข้อมูล - ต้องตรงกับชื่อบนสุดใน profiles.yml
 profile: northwind_dw
 
 # ตำแหน่งของไฟล์แต่ละประเภท (โครงเดียวกับที่คำสั่ง dbt init สร้างให้)
