@@ -2,13 +2,16 @@
 
 create python env eith the name: .venv
 
-`python -m venv .venv`
+```bash
+# Create the Python environment
+python -m venv .venv
 
-``` pythonnv # Create python env.
+# Activate it (Codespaces/Linux/macOS)
+source .venv/bin/activate
 
-#Run these every time for CODESPACES
-python -m venv 
-source .venv/bin/ativate # activate python env
-pip install -r requirements.txt 
+# Install dependencies
+pip install -r requirements.txt
+
+# Run the script
 python scripts/data_extract.py
-print('Hello World')
+```
