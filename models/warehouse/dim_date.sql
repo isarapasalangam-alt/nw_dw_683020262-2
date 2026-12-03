@@ -38,6 +38,7 @@ select
     monthname(full_date)                            as month_name,
     isodow(full_date)                               as week_day,        -- 1 = จันทร์ … 7 = อาทิตย์
     dayname(full_date)                              as day_name,
-    isodow(full_date) <= 5                          as day_is_weekday
+    isodow(full_date) <= 5                          as day_is_weekday,
+    current_timestamp                               as insertion_timestamp
 from days
 order by date_key

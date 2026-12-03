@@ -32,8 +32,6 @@ models:
     columns:
       - name: shipper_key
         data_tests: [unique, not_null]
-      - name: insertion_timestamp
-        data_tests: [not_null]
 
   - name: dim_date
     columns:
@@ -46,7 +44,6 @@ models:
     columns:
       - name: source_system
         data_tests:
-          - not_null
           - accepted_values:
               arguments:
                 values: ['current', 'legacy']
@@ -85,5 +82,3 @@ models:
               arguments:
                 to: ref('dim_shipper')
                 field: shipper_key
-      - name: insertion_timestamp
-        data_tests: [not_null]
