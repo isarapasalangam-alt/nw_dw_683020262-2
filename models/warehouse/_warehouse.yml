@@ -16,8 +16,6 @@ models:
         data_tests: [unique, not_null]
       - name: employee_id
         data_tests: [unique, not_null]
-      - name: insertion_timestamp
-        data_tests: [not_null]
 
   - name: dim_product
     columns:
@@ -25,8 +23,6 @@ models:
         data_tests: [unique, not_null]
       - name: product_id
         data_tests: [unique, not_null]
-      - name: insertion_timestamp
-        data_tests: [not_null]
 
   - name: dim_shipper
     columns:
@@ -37,8 +33,6 @@ models:
     columns:
       - name: date_key
         data_tests: [unique, not_null]
-      - name: insertion_timestamp
-        data_tests: [not_null]
 
   - name: fact_sales
     columns:

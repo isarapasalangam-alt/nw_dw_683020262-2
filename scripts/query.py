@@ -12,12 +12,20 @@ DB_PATH = Path(__file__).resolve().parent.parent / "northwind_dw.duckdb"
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("sql", help="SQL statement to execute")
+    parser.add_argument("sql", help="SQL statement or path to a .sql file")
     args = parser.parse_args()
+
+    sql_path = Path(args.sql)
+    if sql_path.is_file():
+        sql = sql_path.read_text(encoding="utf-8")
+    elif sql_path.suffix.lower() == ".sql":
+        parser.error(f"SQL file not found: {sql_path}")
+    else:
+        sql = args.sql
 
     con = duckdb.connect(str(DB_PATH), read_only=True)
     try:
-        result = con.execute(args.sql)
+        result = con.execute(sql)
         if result.description is None:
             return
 
