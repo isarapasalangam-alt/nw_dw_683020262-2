@@ -9,15 +9,15 @@ ROOT = Path(__file__).resolve().parent.parent
 DB_PATH = ROOT / "northwind_dw.duckdb"
 
 SOURCES = {
-    "customer": "raw/customer.csv",
-    "employees": "raw/employees.csv",
-    "order_details": "raw/order_details.csv",
-    "orders": "raw/orders.csv",
-    "products": "raw/products.csv",
-    "shippers": "raw/shippers.csv",
-    "suppliers": "raw/suppliers.csv",
-    "legacy_orders": "legacy/orders.csv",
-    "legacy_order_details": "legacy/order_details.csv",
+    "customer": "data/raw/customer.csv",
+    "employees": "data/raw/employees.csv",
+    "order_details": "data/raw/order_details.csv",
+    "orders": "data/raw/orders.csv",
+    "products": "data/raw/products.csv",
+    "shippers": "data/raw/shippers.csv",
+    "suppliers": "data/raw/suppliers.csv",
+    "legacy_orders": "data/legacy/orders.csv",
+    "legacy_order_details": "data/legacy/order_details.csv",
 }
 
 
