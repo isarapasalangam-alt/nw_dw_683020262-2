@@ -22,16 +22,16 @@ print(f"my name is {my_dict['name']}")
 # ตารางใน schema raw → ไฟล์ต้นทาง (มาจาก 2 ระบบ)
 SOURCES = {
     # แหล่ง A: ระบบขายปัจจุบัน
-    "customer": "raw/customer.csv",
-    "employees": "raw/employees.csv",
-    "order_details": "raw/order_details.csv",
-    "orders": "raw/orders.csv",
-    "products": "raw/products.csv",
-    "shippers": "raw/shippers.csv",
-    "suppliers": "raw/suppliers.csv",
+    "customer": "data/raw/customer.csv",
+    "employees": "data/raw/employees.csv",
+    "order_details": "data/raw/order_details.csv",
+    "orders": "data/raw/orders.csv",
+    "products": "data/raw/products.csv",
+    "shippers": "data/raw/shippers.csv",
+    "suppliers": "data/raw/suppliers.csv",
     # แหล่ง B: ระบบขายเดิม (มีเฉพาะใบสั่งซื้อและรายการสินค้า)
-    "legacy_orders": "legacy/orders.csv",
-    "legacy_order_details": "legacy/order_details.csv",
+    "legacy_orders": "data/legacy/orders.csv",
+    "legacy_order_details": "data/legacy/order_details.csv",
 }
 
 
